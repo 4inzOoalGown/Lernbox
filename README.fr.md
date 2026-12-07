@@ -4,17 +4,17 @@
 
 # Lernbox
 
-**Calculer plutôt que chercher : une boîte à outils électrique selon les normes suisses, directement dans le navigateur.**
+**Calculer plutôt que chercher : une boîte à outils électrique selon les normes suisses, directement dans le navigateur.**
 
 [![Ouvrir](https://img.shields.io/badge/Ouvrir-4inzooalgown.github.io%2FLernbox-8b7cf6?style=flat-square)](https://4inzooalgown.github.io/Lernbox/)
 [![NIN / SN 411000](https://img.shields.io/badge/NIN-SN%20411000-555?style=flat-square)](#remarque)
-[![Licence : GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-lightgrey?style=flat-square)](LICENSE)
+[![Licence : GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-lightgrey?style=flat-square)](LICENSE)
 
-<a href="https://4inzooalgown.github.io/Lernbox/"><img src="docs/screenshot.png" alt="Elektro-Toolbox : section de câble pour 5 kW sous 400 V, 1,5 mm² recommandé, comparé à toutes les sections normalisées" width="820"></a>
+<a href="https://4inzooalgown.github.io/Lernbox/"><img src="docs/screenshot.png" alt="Elektro-Toolbox : section de câble pour 5 kW sous 400 V, 1,5 mm² recommandé, comparé à toutes les sections normalisées" width="820"></a>
 
 </div>
 
-Lernbox est un recueil de formules qui s'enrichit sans cesse. Son cœur est l'**Elektro-Toolbox**, un outil de planification et de calcul pour les professionnels de l'électricité : on saisit ses valeurs et le résultat s'affiche aussitôt, avec le détail du calcul et une comparaison. Rien à installer, pas de compte.
+Lernbox est un recueil de formules qui s'enrichit sans cesse. Son cœur est l'**Elektro-Toolbox**, un outil de planification et de calcul pour les professionnels de l'électricité : on saisit ses valeurs et le résultat s'affiche aussitôt, avec le détail du calcul et une comparaison. Rien à installer, pas de compte.
 
 > L'outil est en allemand et suit la norme suisse sur les installations à basse tension NIBT (SN 411000).
 
@@ -37,7 +37,7 @@ La boîte à outils travaille avec des valeurs indicatives (isolation PVC, 30 °
 
 ## Construction
 
-Le code se trouve dans [`site/`](site/) : du HTML, du CSS et du JavaScript purs, sans étape de build. Dès que quelque chose change dans `site/`, GitHub Actions publie la page sur GitHub Pages. Pour l'essayer en local, il suffit d'ouvrir `site/index.html` dans un navigateur.
+Le code se trouve dans [`site/`](site/) : du HTML, du CSS et du JavaScript purs, sans étape de build. Dès que quelque chose change dans `site/`, GitHub Actions publie la page sur GitHub Pages. Pour l'essayer en local, il suffit d'ouvrir `site/index.html` dans un navigateur.
 
 ## Licence
 
